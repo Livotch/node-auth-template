@@ -1,0 +1,7 @@
+{
+  "email": {
+    "subject": {
+      "resetPassword": "Password reset request"
+    }
+  }
+}
